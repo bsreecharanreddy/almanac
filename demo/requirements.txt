@@ -228,7 +228,7 @@ logfire-api==5.0.0
     # via
     #   pydantic-evals
     #   pydantic-graph
-mako==1.4.1
+mako==1.4.2
     # via alembic
 markdown-it-py==4.2.0
     # via rich
