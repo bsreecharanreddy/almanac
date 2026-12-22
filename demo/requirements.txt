@@ -252,7 +252,7 @@ mdurl==0.1.2
     # via markdown-it-py
 mlflow==3.16.0
     # via almanac
-mlflow-skinny==3.16.0
+mlflow-skinny==3.18.0
     # via mlflow
 mlflow-tracing==3.16.0
     # via mlflow
