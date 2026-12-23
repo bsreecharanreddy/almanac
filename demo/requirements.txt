@@ -502,7 +502,7 @@ sqlalchemy==2.0.52
     # via
     #   alembic
     #   mlflow
-sqlparse==0.6.0
+sqlparse==0.6.1
     # via mlflow-skinny
 sse-starlette==3.4.11
     # via mcp
