@@ -367,7 +367,7 @@ protobuf==6.33.6
     #   streamlit
 py-key-value-aio==0.4.5
     # via fastmcp-slim
-pyarrow==25.0.1
+pyarrow==26.0.1
     # via
     #   mlflow
     #   streamlit
